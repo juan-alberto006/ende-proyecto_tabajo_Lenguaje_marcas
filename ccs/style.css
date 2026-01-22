@@ -1,0 +1,174 @@
+/* CCS GENERAL */
+
+html {
+    scroll-behavior: smooth;  /* Suaviza el desplazamiento al navegar entre #id */
+}
+
+body {
+    margin: 0;               /* Elimina el margen exterior por defecto del body */
+    padding: 0;              /* Elimina el espacio interior para controlar diseño al 100% */
+    font-family: monospace;  /* Fuente del texto */
+    background-size: cover;  /* La imagen cubre toda la pantalla */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    background-attachment: fixed; /* Fija la imagen al hacer scroll */
+    color: white;            /* Color del texto global */
+    font-size: 20px;         /* Tamaño base del texto */
+}
+
+/* HEADER */
+
+header {
+    background-color: #0033CC; /* Color de fondo del encabezado */
+    text-align: center;        /* Centra texto e imágenes dentro del header */
+    padding: 20px 0;           /* Espacio interior arriba y abajo */
+}
+
+header img.sonic {
+    width: 80px;               /* Tamaño del gif */
+    display: block;            /* Permite centrado automático con margin auto */
+    margin: 10px auto 0 auto;  /* 10px arriba, auto a los lados (centra), 0 abajo */
+}
+
+/* MENÚ */
+
+nav ul {
+    list-style: none;          /* Elimina viñetas del menú */
+    padding: 0;                /* Elimina espacio interior del UL */
+    margin: 15px 0 0 0;        /* Separa el menú del header */
+    display: flex;             /* Pone los <li> en horizontal */
+    justify-content: center;   /* Centra el menú */
+    gap: 30px;                 /* Espaciado entre elementos del menú */
+}
+
+nav ul li h3 {
+    margin: 0;                 /* Evita espacios indeseados */
+    font-weight: normal;       /* Peso normal para estética minimalista */
+    font-size: 16px;           /* Tamaño del texto del menú */
+}
+
+nav ul li h3 a {
+    color: white;              /* Color del texto del menú */
+    text-decoration: none;     /* Quita el subrayado */
+}
+
+nav ul li h3 a:hover {
+    color: #00FFFF;            /* Color cyan al pasar el ratón */
+    text-shadow: 0 0 10px #00FFFF; /* Brillo alrededor del texto */
+    cursor: pointer;           /* Cursor tipo mano */
+}
+
+/* PÁGINA INDEX */
+
+/* Fondo específico del index */
+body.index {
+    background-image: url("../fotos/gtaVI.jpeg"); /* Imagen fondo del index */
+}
+
+/* Estilo de texto general */
+p, summary {
+    text-align: center;        /* Centra el texto */
+    font-weight: bold;         /* Texto más grueso */
+}
+
+/* LISTA PERSONALIZADA INDEX */
+.lista-videojuegos {
+    list-style-type: square;   /* Viñetas cuadradas */
+    padding-left: 40px;        /* Desplaza la lista hacia dentro */
+    font-weight: bold;         /* Resalta el texto */
+}
+
+/* PÁGINA VIDEOJUEGOS */
+
+body.paginajuegos {
+    background-image: url("../fotos/fondo.jpeg"); /* Imagen de fondo específica */
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    display: flex;             /* Dos columnas (contenido + top ventas) */
+    justify-content: space-between; /* Separa ambas columnas */
+    width: 90%;                /* Anchura del contenido */
+    margin: 30px auto;         /* Centra el main y deja espacio arriba */
+    gap: 20px;                 /* Espacio entre la columna izquierda y derecha */
+}
+
+/* COLUMNA IZQUIERDA */
+.contenido {
+    flex: 3;                   /* Ocupa 3/4 del espacio */
+}
+
+/* COLUMNA DERECHA (TOP VENTA) */
+.top-ventas {
+    flex: 1;                   /* Ocupa 1/4 del espacio */
+    background-color: red;     /* Fondo rojo visible */
+    padding: 15px;             /* Espacio interior del recuadro */
+    border-radius: 10px;       /* Bordes redondeados */
+    position: sticky;          /* Se mantiene visible al hacer scroll */
+    top: 20px;                 /* Distancia desde la parte superior */
+    height: fit-content;       /* Se ajusta a su contenido */
+}
+
+.top-ventas a {
+    color: black;              /* Color de texto normal */
+    text-decoration: none;     /* Sin subrayado */
+}
+
+.top-ventas a:hover {
+    color: #00FFFF;            /* Color cyan al pasar el ratón */
+    text-shadow: 0 0 10px #00FFFF; /* Efecto brillo */
+}
+
+/* GRID DE 2 COLUMNAS */
+
+.sections-grid {
+    display: grid;             /* Activa el sistema grid */
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
+    gap: 30px;                 /* Espacio entre las tarjetas */
+}
+
+.sections-grid article {
+    background-color: rgba(0,0,0,0.6); /* Fondo negro semitransparente */
+    padding: 20px;             /* Espacio interior */
+    border-radius: 12px;       /* Bordes redondeados */
+    text-align: center;        /* Centrado interno */
+}
+
+.sections-grid img {
+    width: 100%;               /* Ocupa el ancho completo del article */
+    border-radius: 10px;       /* Bordes suaves */
+}
+
+/* GLOSARIO */
+
+.definiciones {
+    background-color: rgba(0,0,0,0.6); /* Caja oscura semitransparente */
+    padding: 20px;                     /* Espacio interior */
+    border-radius: 12px;               /* Bordes redondeados */
+    margin-top: 40px;                  /* Separación con contenido anterior */
+}
+
+.definiciones dt {
+    font-weight: bold;                 /* Palabras del glosario resaltadas */
+    margin-top: 10px;                  /* Espacio superior entre términos */
+}
+
+.definiciones dd {
+    margin-left: 20px;                 /* Indentación respecto al dt */
+    margin-bottom: 10px;               /* Separación entre definiciones */
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;                /* Centra el contenido del footer */
+    margin-top: 40px;                  /* Separa el footer del contenido */
+}
+
+footer nav a {
+    color: white;                      /* Enlaces blancos */
+    text-decoration: none;             /* Sin subrayado */
+}
+
+footer nav a:hover {
+    color: #00FFFF;                    /* Efecto hover cyan */
+}
