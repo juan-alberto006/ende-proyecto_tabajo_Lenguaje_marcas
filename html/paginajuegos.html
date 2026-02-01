@@ -1,145 +1,200 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-	<meta name="description" content="Pagina de videojuegos">
-	<meta name="author" content="Juan Arazola">
-	<title>GAME TOTAL</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Catálogo de videojuegos de Game Total">
+    <meta name="author" content="Juan Arazola">
+    <title>GAME TOTAL - Juegos</title>
+    <link rel="stylesheet" href="../ccs/style.css">
+    <link rel="icon" href="../fotos/sonic.gif" type="image/x-icon">
+    <style>
+        /* ESTILOS INTERNOS: LISTAS DE DEFINICIÓN */
 
+        /* Selector de etiqueta para el término a definir (Definition Term) */
+        dt {
+            font-weight: bold;
+            
+            color: #00FFFF;
+            
+            margin-top: 10px;
+            
+        }
 
-<link rel="stylesheet" href="../ccs/style.css">
-
+        /* Selector de etiqueta para la descripción del término (Definition Description) */
+        dd {
+            margin-left: 20px;
+            
+            font-style: italic;
+            
+            color: #cccccc;
+            
+        }
+    </style>
 </head>
 
-<body class="paginajuegos">
+<body class="index">
 
-<header>
-    <h1>GAME TOTAL STORE</h1>
-    <img src="../fotos/sonic.gif" class="sonic">
+    <header>
+        <h1>GAME TOTAL STORE</h1>
+        <img src="../fotos/sonic.gif" class="sonic" alt="Logo animado de Sonic">
+        <nav>
+            <ul>
+                <li>
+                    <h3><a href="index.html">Inicio</a></h3>
+                </li>
+                <li>
+                    <h3><a href="paginajuegos.html">Juegos</a></h3>
+                </li>
+                <li>
+                    <h3><a href="https://www.hobbyconsolas.com" target="_blank">Noticias</a></h3>
+                </li>
+                <li>
+                    <h3><a href="trabajaconnosotros.html">Trabaja con nosotros</a></h3>
+                </li>
+                <li>
+                    <h3><a href="tabla.html">Títulos más jugados</a></h3>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-    <nav>
-        <ul>
-            <li><h3><a href="index.html">Inicio</a></h3></li>
-            <li><h3><a href="paginajuegos.html">Juegos</a></h3></li>
-            <li><h3><a href="https://www.hobbyconsolas.com/" target="_blanck">Noticias</a></h3></li>
-            <li><h3><a href="paginajuegos.html">Nosotros</a></h3></li>
-            <li><h3><a href="#1">Web interés</a></h3></li>
+    <main>
+        <div class="contenido">
+            <div class="sections-grid">
+                <article id="fortnite">
+                    <h3>Fortnite</h3>
+                    <p>Acción frenética y construcción épica.</p>
+                    <img src="../fotos/fornite.jpeg" alt="Portada de Fortnite">
+                    <footer>El battle royale que revolucionó el gaming moderno.</footer>
+                </article>
 
-        </ul>
-    </nav>
-</header>
+                <article id="cod6">
+                    <h3>Call of Duty VI</h3>
+                    <p>Acción intensa y multijugador competitivo.</p>
+                    <img src="../fotos/call.jpeg" alt="Portada de Call of Duty">
+                    <footer>La saga shooter más famosa del mundo.</footer>
+                </article>
 
-<main>
-    <div class="contenido">
+                <article id="efootball">
+                    <h3>eFootball</h3>
+                    <p>Simulador gratuito centrado en la competición online.</p>
+                    <img src="../fotos/efotball.jpeg" alt="Portada de eFootball">
+                    <footer>Evolución del antiguo PES.</footer>
+                </article>
 
-        <div class="sections-grid">
+                <article id="minecraft">
+                    <h3>Minecraft</h3>
+                    <p>Creatividad sin límites en un mundo infinito.</p>
+                    <img src="../fotos/minecraft.jpeg" alt="Mundo de Minecraft">
+                    <footer>El sandbox más vendido de la historia.</footer>
+                </article>
 
-            <article id="fortnite">
-                <h3>Fortnite</h3>
-                <p>Acción frenética y construcción épica.</p>
-                <img src="../fotos/fornite.jpeg">
-                <footer>El battle royale que revolucionó el gaming moderno.</footer>
-            </article>
+                <article id="sonic2">
+                    <h3>Sonic 2</h3>
+                    <img src="../fotos/sonicytails.jpeg" alt="Sonic y Tails">
+                    <footer>El erizo azul más rápido.</footer>
+                </article>
 
-            <article id="cod6">
-                <h3>Call of Duty VI</h3>
-                <p>Acción intensa y multijugador competitivo.</p>
-                <img src="../fotos/call.jpeg">
-                <footer>La saga shooter más famosa del mundo.</footer>
-            </article>
+                <article id="tetris">
+                    <h3>Tetris</h3>
+                    <img src="../fotos/tetris.jpeg" alt="Piezas de Tetris">
+                    <footer>El puzzle más icónico.</footer>
+                </article>
 
-            <article id="efootball">
-                <h3>eFootball</h3>
-                <p>Simulador gratuito centrado en la competición online.</p>
-                <img src="../fotos/efotball.jpeg">
-                <footer>Evolución del antiguo PES.</footer>
-            </article>
+                <article id="fifa2023">
+                    <h3>FIFA 2023</h3>
+                    <img src="../fotos/fifa.jpeg" alt="Portada FIFA 23">
+                    <footer>Último FIFA antes de EA Sports FC.</footer>
+                </article>
 
-            <article id="minecraft">
-                <h3>Minecraft</h3>
-                <p>Creatividad sin límites en un mundo infinito.</p>
-                <img src="../fotos/minecraft.jpeg">
-                <footer>El sandbox más vendido de la historia.</footer>
-            </article>
+                <article id="metalslug">
+                    <h3>Metal Slug IV</h3>
+                    <img src="../fotos/metal.jpeg" alt="Captura de Metal Slug">
+                    <footer>Acción arcade clásica.</footer>
+                </article>
 
-            <article id="sonic2">
-                <h3>Sonic 2</h3>
-                <img src="../fotos/sonicytails.jpeg">
-                <footer>El erizo azul más rápido.</footer>
-            </article>
+                <article id="mariopeach">
+                    <h3>Mario Peach Edition</h3>
+                    <img src="../fotos/mario.jpeg" alt="Mario y Peach">
+                    <footer>Aventura protagonizada por Peach.</footer>
+                </article>
 
-            <article id="tetris">
-                <h3>Tetris</h3>
-                <img src="../fotos/tetris.jpeg">
-                <footer>El puzzle más icónico.</footer>
-            </article>
+                <article id="re3">
+                    <h3>Resident Evil III</h3>
+                    <img src="../fotos/resident.jpeg" alt="Némesis Resident Evil">
+                    <footer>Némesis te espera.</footer>
+                </article>
+            </div>
 
-            <article id="fifa2023">
-                <h3>FIFA 2023</h3>
-                <img src="../fotos/fifa.jpeg">
-                <footer>Último FIFA antes de EA Sports FC.</footer>
-            </article>
-
-            <article id="metalslug">
-                <h3>Metal Slug IV</h3>
-                <img src="../fotos/metal.jpeg">
-                <footer>Acción arcade clásica.</footer>
-            </article>
-
-            <article id="mariopeach">
-                <h3>Mario Peach Edition</h3>
-                <img src="../fotos/mario.jpeg">
-                <footer>Aventura protagonizada por Peach.</footer>
-            </article>
-
-            <article id="re3">
-                <h3>Resident Evil III</h3>
-                <img src="../fotos/resident.jpeg">
-                <footer>Némesis te espera.</footer>
-            </article>
-
+            <section class="definiciones">
+                <h2>Glosario de videojuegos</h2>
+                <details>
+                    <summary>Haz clic para ver los términos técnicos</summary>
+                    <dl>
+                        <dt>FPS</dt>
+                        <dd>Frames Per Second: Imágenes por segundo que determinan la fluidez.</dd>
+                        <dt>NPC</dt>
+                        <dd>Non-Player Character: Personaje no jugable controlado por la IA.</dd>
+                        <dt>Loot</dt>
+                        <dd>Botín u objetos obtenidos al derrotar enemigos o abrir cofres.</dd>
+                        <dt>Respawn</dt>
+                        <dd>Acción de reaparecer en el juego tras haber muerto.</dd>
+                        <dt>Hitbox</dt>
+                        <dd>Área invisible que detecta las colisiones o impactos en un personaje.</dd>
+                    </dl>
+                </details>
+            </section>
         </div>
 
-        <section class="definiciones">
-            <h2>Glosario de videojuegos</h2>
-            <details>
-                <dl>
-                    <dt>FPS</dt><dd>Imágenes por segundo.</dd>
-                    <dt>NPC</dt><dd>Personaje no jugable.</dd>
-                    <dt>Loot</dt><dd>Objetos obtenidos.</dd>
-                    <dt>Respawn</dt><dd>Reaparición del jugador.</dd>
-                    <dt>Hitbox</dt><dd>Área de impacto.</dd>
-                </dl>
-            </details>
-        </section>
+        <aside class="top-ventas">
+            <p><b>Top juegos más vendidos</b></p>
+            <ol reversed start="10">
+                <li><a href="#fortnite">Fortnite</a></li>
+                <li><a href="#cod6">Call of Duty VI</a></li>
+                <li><a href="#efootball">eFootball</a></li>
+                <li><a href="#minecraft">Minecraft</a></li>
+                <li><a href="#sonic2">Sonic 2</a></li>
+                <li><a href="#tetris">Tetris</a></li>
+                <li><a href="#fifa2023">FIFA 2023</a></li>
+                <li><a href="#metalslug">Metal Slug</a></li>
+                <li><a href="#mariopeach">Mario Peach</a></li>
+                <li><a href="#re3">Resident Evil 3</a></li>
+            </ol>
+        </aside>
+    </main>
 
-    </div>
+    <footer id="pie-pagina">
+        <p>2026 GAME STORE - <a href="mailto:GAMESTORE@example.com">Contáctanos</a></p>
+        <nav aria-label="Enlaces legales">
+            <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a>
+        </nav>
+    </footer>
 
-    <aside class="top-ventas">
-        <p><b>Top juegos más vendidos</b></p>
+    <audio id="musicaFondo" loop>
+    <source src="../audio/tetris_techno.mp3" type="audio/mpeg">
+</audio>
+<script>
+    // Escucha el primer clic que haga el usuario en cualquier parte del documento
+    // Esto es necesario porque los navegadores bloquean el audio automático
+    document.addEventListener("click", function () {
 
-        <ol reversed start="10">
-            <li><a href="#fortnite">Fortnite</a></li>
-            <li><a href="#cod6">Call of Duty VI</a></li>
-            <li><a href="#efootball">eFootball</a></li>
-            <li><a href="#minecraft">Minecraft</a></li>
-            <li><a href="#sonic2">Sonic 2</a></li>
-            <li><a href="#tetris">Tetris</a></li>
-            <li><a href="#fifa2023">FIFA 2023</a></li>
-            <li><a href="#metalslug">Metal Slug</a></li>
-            <li><a href="#mariopeach">Mario Peach</a></li>
-            <li><a href="#re3">Resident Evil 3</a></li>
-        </ol>
-    </aside>
+        // Obtiene el elemento <audio> por su id
+        const audio = document.getElementById("musicaFondo");
 
-</main>
+        // Ajusta el volumen del audio al 50%
+        // El valor va de 0.0 (silencio) a 1.0 (volumen máximo)
+        audio.volume = 0.5;
 
-<footer id="1">
-    <p>2025 GAME STORE - <a href="mailto:GAMESTORE@example.com">Contáctanos</a></p>
-    <nav aria-label="Enlaces legales">
-        <a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a>
-    </nav>
-</footer>
+        // Reproduce el audio cuando el usuario interactúa con la página
+        audio.play();
+
+    }, { once: true }); // El evento se ejecuta solo una vez para evitar que el audio se reinicie
+</script>
+
+
+
 
 </body>
+
 </html>

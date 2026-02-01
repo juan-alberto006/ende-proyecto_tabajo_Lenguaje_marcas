@@ -1,174 +1,224 @@
-/* CCS GENERAL */
+/*  CSS GENERAL*/
 
+/* Scroll suave */
 html {
-    scroll-behavior: smooth;  /* Suaviza el desplazamiento al navegar entre #id */
+    scroll-behavior: smooth;
 }
 
+/* Estilos base */
 body {
-    margin: 0;               /* Elimina el margen exterior por defecto del body */
-    padding: 0;              /* Elimina el espacio interior para controlar diseño al 100% */
-    font-family: monospace;  /* Fuente del texto */
-    background-size: cover;  /* La imagen cubre toda la pantalla */
-    background-repeat: no-repeat; /* Evita que la imagen se repita */
-    background-attachment: fixed; /* Fija la imagen al hacer scroll */
-    color: white;            /* Color del texto global */
-    font-size: 20px;         /* Tamaño base del texto */
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-size: 20px;
 }
 
-/* HEADER */
+/* HEADER (STICKY CORREGIDO) */
 
 header {
-    background-color: #0033CC; /* Color de fondo del encabezado */
-    text-align: center;        /* Centra texto e imágenes dentro del header */
-    padding: 20px 0;           /* Espacio interior arriba y abajo */
+    background-color: #0033CC;
+    text-align: center;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* ← FIX: evita que otros sticky se superpongan */
 }
 
+/* Logo */
 header img.sonic {
-    width: 80px;               /* Tamaño del gif */
-    display: block;            /* Permite centrado automático con margin auto */
-    margin: 10px auto 0 auto;  /* 10px arriba, auto a los lados (centra), 0 abajo */
+    width: 80px;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
 }
 
-/* MENÚ */
+/* MENÚ (SIN STICKY) */
 
 nav ul {
-    list-style: none;          /* Elimina viñetas del menú */
-    padding: 0;                /* Elimina espacio interior del UL */
-    margin: 15px 0 0 0;        /* Separa el menú del header */
-    display: flex;             /* Pone los <li> en horizontal */
-    justify-content: center;   /* Centra el menú */
-    gap: 30px;                 /* Espaciado entre elementos del menú */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: static; /* ← FIX: no usar sticky aquí */
 }
 
 nav ul li h3 {
-    margin: 0;                 /* Evita espacios indeseados */
-    font-weight: normal;       /* Peso normal para estética minimalista */
-    font-size: 16px;           /* Tamaño del texto del menú */
+    margin: 0;
+    font-weight: normal;
+    font-size: 14px;
 }
 
 nav ul li h3 a {
-    color: white;              /* Color del texto del menú */
-    text-decoration: none;     /* Quita el subrayado */
+    color: white;
+    text-decoration: none;
 }
 
 nav ul li h3 a:hover {
-    color: #00FFFF;            /* Color cyan al pasar el ratón */
-    text-shadow: 0 0 10px #00FFFF; /* Brillo alrededor del texto */
-    cursor: pointer;           /* Cursor tipo mano */
+    color: #00FFFF;
+    text-shadow: 0 0 10px #00FFFF;
+    cursor: pointer;
 }
 
-/* PÁGINA INDEX */
+/* FONDOS POR PÁGINA */
 
-/* Fondo específico del index */
 body.index {
-    background-image: url("../fotos/gtaVI.jpeg"); /* Imagen fondo del index */
+    background-image: url("../fotos/gtaVI.jpeg");
 }
-
-/* Estilo de texto general */
-p, summary {
-    text-align: center;        /* Centra el texto */
-    font-weight: bold;         /* Texto más grueso */
-}
-
-/* LISTA PERSONALIZADA INDEX */
-.lista-videojuegos {
-    list-style-type: square;   /* Viñetas cuadradas */
-    padding-left: 40px;        /* Desplaza la lista hacia dentro */
-    font-weight: bold;         /* Resalta el texto */
-}
-
-/* PÁGINA VIDEOJUEGOS */
 
 body.paginajuegos {
-    background-image: url("../fotos/fondo.jpeg"); /* Imagen de fondo específica */
+    background-image: url("../fotos/fondo.jpeg");
 }
 
-/* CONTENEDOR PRINCIPAL */
+/* MAIN */
+
 main {
-    display: flex;             /* Dos columnas (contenido + top ventas) */
-    justify-content: space-between; /* Separa ambas columnas */
-    width: 90%;                /* Anchura del contenido */
-    margin: 30px auto;         /* Centra el main y deja espacio arriba */
-    gap: 20px;                 /* Espacio entre la columna izquierda y derecha */
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 160px auto 30px auto; /* ← FIX: compensa la altura del header */
+    gap: 20px;
 }
 
-/* COLUMNA IZQUIERDA */
 .contenido {
-    flex: 3;                   /* Ocupa 3/4 del espacio */
+    flex: 3;
 }
 
-/* COLUMNA DERECHA (TOP VENTA) */
+/* ASIDE STICKY  */
+
 .top-ventas {
-    flex: 1;                   /* Ocupa 1/4 del espacio */
-    background-color: red;     /* Fondo rojo visible */
-    padding: 15px;             /* Espacio interior del recuadro */
-    border-radius: 10px;       /* Bordes redondeados */
-    position: sticky;          /* Se mantiene visible al hacer scroll */
-    top: 20px;                 /* Distancia desde la parte superior */
-    height: fit-content;       /* Se ajusta a su contenido */
+    flex: 1;
+    background-color: red;
+    padding: 15px;
+    border-radius: 10px;
+    position: sticky;
+    top: 160px; /* ← FIX: respeta la altura del header */
+    height: fit-content;
 }
 
 .top-ventas a {
-    color: black;              /* Color de texto normal */
-    text-decoration: none;     /* Sin subrayado */
+    color: black;
+    text-decoration: none;
 }
 
 .top-ventas a:hover {
-    color: #00FFFF;            /* Color cyan al pasar el ratón */
-    text-shadow: 0 0 10px #00FFFF; /* Efecto brillo */
+    color: #00FFFF;
+    text-shadow: 0 0 10px #00FFFF;
 }
 
-/* GRID DE 2 COLUMNAS */
+/* GRID */
 
 .sections-grid {
-    display: grid;             /* Activa el sistema grid */
-    grid-template-columns: repeat(2, 1fr); /* 2 columnas iguales */
-    gap: 30px;                 /* Espacio entre las tarjetas */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
 }
 
 .sections-grid article {
-    background-color: rgba(0,0,0,0.6); /* Fondo negro semitransparente */
-    padding: 20px;             /* Espacio interior */
-    border-radius: 12px;       /* Bordes redondeados */
-    text-align: center;        /* Centrado interno */
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
 }
 
 .sections-grid img {
-    width: 100%;               /* Ocupa el ancho completo del article */
-    border-radius: 10px;       /* Bordes suaves */
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TEXTO */
+
+p, summary {
+    text-align: center;
+    font-weight: bold;
+}
+
+.lista-videojuegos {
+    list-style-type: square;
+    padding-left: 40px;
+    font-weight: bold;
 }
 
 /* GLOSARIO */
 
 .definiciones {
-    background-color: rgba(0,0,0,0.6); /* Caja oscura semitransparente */
-    padding: 20px;                     /* Espacio interior */
-    border-radius: 12px;               /* Bordes redondeados */
-    margin-top: 40px;                  /* Separación con contenido anterior */
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 40px;
 }
 
 .definiciones dt {
-    font-weight: bold;                 /* Palabras del glosario resaltadas */
-    margin-top: 10px;                  /* Espacio superior entre términos */
+    font-weight: bold;
+    margin-top: 10px;
 }
 
 .definiciones dd {
-    margin-left: 20px;                 /* Indentación respecto al dt */
-    margin-bottom: 10px;               /* Separación entre definiciones */
+    margin-left: 20px;
+    margin-bottom: 10px;
 }
 
 /* FOOTER */
 
 footer {
-    text-align: center;                /* Centra el contenido del footer */
-    margin-top: 40px;                  /* Separa el footer del contenido */
+    text-align: center;
+    margin-top: 40px;
 }
 
 footer nav a {
-    color: white;                      /* Enlaces blancos */
-    text-decoration: none;             /* Sin subrayado */
+    color: white;
+    text-decoration: none;
 }
 
 footer nav a:hover {
-    color: #00FFFF;                    /* Efecto hover cyan */
+    color: #00FFFF;
+}
+
+/* TABLAS */
+
+table {
+    border-collapse: collapse;
+    margin: 40px auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #0a0a0a;
+    text-shadow: 0 0 10px #00FFFF;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #00FFFF;
+}
+
+th {
+    background-color: #18cc00;
+    color: white;
+    font-size: 18px;
+}
+
+td {
+    font-size: 16px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+    background-color: rgba(0, 255, 255, 0.2);
+    cursor: pointer;
 }
